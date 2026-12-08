@@ -1,0 +1,11 @@
+id: "001"
+slug: "aryabhata-year"
+pillar: "astronomy"
+epistemic_tag: "[MATH]"
+claim_summary: "Aryabhata's sidereal year value vs modern value"
+verification: "AI-DRAFT"
+status: "exemplar"
+duration_sec: 45
+languages: ["en", "hi-latn", "hi"]
+primary_source: "Aryabhatiya, Kalakriya pada, verse 2 — 365 days 6 hours 12 min 30 sec (365.25868 days)"
+proof_file: "verify_aryabhata_year.py"

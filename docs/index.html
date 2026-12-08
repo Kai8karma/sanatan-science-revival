@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanatan Science Revival — Scripture & Pattern Explorer</title>
+<style>body{font-family:system-ui,sans-serif;max-width:1100px;margin:0 auto;padding:24px;background:#fff8ee;color:#1a1a1a}header{display:flex;justify-content:space-between;align-items:center}input,select{padding:10px;border-radius:10px;border:1px solid #ddd;width:100%} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:16px}.card{border:1px solid #eee;border-radius:16px;padding:16px;background:#fff}.tag{font-weight:700;padding:4px 8px;border-radius:999px;font-size:12px}.MATH{background:#dcfce7}.HISTORY{background:#dbeafe}.MYTH{background:#fce7f3}.LAB-ONLY{background:#fef9c3} .pill{font-size:12px;opacity:.7}</style></head>
+<body><header><div><h1>🕉️ Sanatan Science Revival</h1><p>Proof Is Open. Performance Is Owned. Every reel → proof.py + primary source + epistemic tag.</p></div><div><b>Kai</b> · MIT / CC BY-SA · Videos ©</div></header>
+<div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px"><input id="q" placeholder="Search: aryabhata, mercury, vimana, pi..."><select id="pillar"><option value="">All pillars</option><option>astronomy</option><option>mathematics</option><option>medicine</option><option>materials</option><option>aeronautics</option><option>architecture</option><option>linguistics</option><option>mind</option><option>chemistry</option><option>navigation</option></select><select id="tag"><option value="">All tags</option><option>[MATH]</option><option>[HISTORY]</option><option>[MYTH]</option><option>[LAB-ONLY]</option></select></div>
+<p id="count"></p><div class="grid" id="grid"></div>
+<script>
+let data=[];
+fetch('catalog.json').then(r=>r.json()).then(j=>{data=j.reels; render();});
+function render(){
+ const q=(document.getElementById('q').value||'').toLowerCase();
+ const p=document.getElementById('pillar').value; const t=document.getElementById('tag').value;
+ const f=data.filter(r=> (!p||r.pillar===p) && (!t||r.epistemic_tag===t) && (r.slug+r.claim+r.hooks.en).toLowerCase().includes(q));
+ document.getElementById('count').textContent = f.length+' reels — '+data.length+' total · AI-DRAFT until scholar-verified';
+ document.getElementById('grid').innerHTML=f.map(r=>`<div class="card"><div style="display:flex;justify-content:space-between"><span class="pill">${r.id} · ${r.pillar}</span><span class="tag ${r.epistemic_tag.replace(/\[|\]/g,'')}">${r.epistemic_tag}</span></div><h3>${r.id} — ${r.slug}</h3><p>${r.claim}</p><p><b>EN:</b> ${r.hooks.en}</p><p><b>Hinglish:</b> ${r.hooks['hi-latn']}</p><p><b>हिंदी:</b> ${r.hooks.hi}</p><p class="pill">Verification: ${r.verification} · Proof: reels/${r.id}-${r.slug}/</p></div>`).join('');
+}
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('pillar').addEventListener('change',render);
+document.getElementById('tag').addEventListener('change',render);
+</script></body></html>

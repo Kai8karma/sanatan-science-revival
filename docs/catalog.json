@@ -1,0 +1,1447 @@
+{
+  "count": 103,
+  "reels": [
+    {
+      "id": "001",
+      "slug": "aryabhata-year",
+      "pillar": "astronomy",
+      "epistemic_tag": "[MATH]",
+      "claim": "Aryabhata's sidereal year value vs modern value",
+      "hooks": {
+        "en": "Aryabhata calculated the year to 365.25868 days",
+        "hi-latn": "Aryabhata ne saal ko 365.25868 din bola tha — kitna accurate?",
+        "hi": "आर्यभट ने वर्ष को 365.25868 दिन बताया — कितना सटीक?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "002",
+      "slug": "precession",
+      "pillar": "astronomy",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Precession knowledge in Indian astronomy",
+      "hooks": {
+        "en": "Precession of equinoxes in Surya Siddhanta",
+        "hi-latn": "Surya Siddhanta me precession ka concept pehle se tha?",
+        "hi": "सूर्य सिद्धांत में अयनांश का उल्लेख पहले से था?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "003",
+      "slug": "eclipse-math",
+      "pillar": "astronomy",
+      "epistemic_tag": "[MATH]",
+      "claim": "Geometric eclipse models",
+      "hooks": {
+        "en": "Eclipse prediction without telescopes",
+        "hi-latn": "Bina telescope ke grahan kaise predict karte the?",
+        "hi": "बिना दूरबीन के ग्रहण की भविष्यवाणी कैसे होती थी?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "004",
+      "slug": "lunar-month",
+      "pillar": "astronomy",
+      "epistemic_tag": "[MATH]",
+      "claim": "Lunar month calculation",
+      "hooks": {
+        "en": "Synodic month 29.530589 days",
+        "hi-latn": "Chandramas 29.53 din — modern value se compare",
+        "hi": "चंद्रमास 29.53 दिन — आधुनिक मान से तुलना"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "005",
+      "slug": "heliocentrism-debate",
+      "pillar": "astronomy",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Aryabhata rotation of Earth, not full heliocentrism",
+      "hooks": {
+        "en": "Was there an Indian heliocentric idea?",
+        "hi-latn": "Kya Bharat me heliocentric soch thi?",
+        "hi": "क्या भारत में सूर्य-केंद्रित सोच थी?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "006",
+      "slug": "nakshatra-system",
+      "pillar": "astronomy",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Nakshatra as observational astronomy",
+      "hooks": {
+        "en": "27 Nakshatras as a lunar coordinate system",
+        "hi-latn": "27 Nakshatra ek lunar map hain?",
+        "hi": "27 नक्षत्र एक चंद्र मानचित्र हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "007",
+      "slug": "cosmic-cycles",
+      "pillar": "astronomy",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Yuga as cosmological myth, not measured geology",
+      "hooks": {
+        "en": "Yuga cycles vs geological time",
+        "hi-latn": "Yuga cycles ko geological time se compare karein?",
+        "hi": "युग चक्र बनाम भूवैज्ञानिक समय"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "008",
+      "slug": "aryabhata-pi",
+      "pillar": "astronomy",
+      "epistemic_tag": "[MATH]",
+      "claim": "Sine table accuracy",
+      "hooks": {
+        "en": "Pi and sine tables in Aryabhatiya",
+        "hi-latn": "Aryabhata ki sine table aaj bhi kaam karti hai?",
+        "hi": "आर्यभट की ज्या सारणी आज भी काम करती है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "009",
+      "slug": "bhaskara-gravity",
+      "pillar": "astronomy",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Bhaskara's description vs Newtonian gravity",
+      "hooks": {
+        "en": "Bhaskara II on gravity before Newton?",
+        "hi-latn": "Bhaskara ne gravity ke baare me kya likha?",
+        "hi": "भास्कर ने गुरुत्व के बारे में क्या लिखा?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "010",
+      "slug": "vedanga-jyotisha",
+      "pillar": "astronomy",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Dating and content of Vedanga Jyotisha",
+      "hooks": {
+        "en": "Vedanga Jyotisha: earliest astronomy text?",
+        "hi-latn": "Vedanga Jyotisha kitna purana hai?",
+        "hi": "वेदांग ज्योतिष कितना पुराना है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "011",
+      "slug": "zero-place-value",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Place-value decimal system",
+      "hooks": {
+        "en": "Zero and place-value: what India actually gave",
+        "hi-latn": "Zero sirf number nahi, place-value system tha",
+        "hi": "शून्य सिर्फ संख्या नहीं, स्थान-मान पद्धति थी"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "012",
+      "slug": "sulba-sutras",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Sulba Sutra geometric constructions",
+      "hooks": {
+        "en": "Sulba Sutras and Pythagoras before Pythagoras",
+        "hi-latn": "Sulba Sutra me Pythagoras se pehle ka theorem?",
+        "hi": "शुल्ब सूत्र में पाइथागोरस से पहले का प्रमेय?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "013",
+      "slug": "brahmagupta-zero",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Brahmagupta zero rules, incl. error on 0/0",
+      "hooks": {
+        "en": "Brahmagupta's rules for zero",
+        "hi-latn": "Brahmagupta ne zero se divide karne pe kya kaha?",
+        "hi": "ब्रह्मगुप्त ने शून्य से भाग पर क्या कहा?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "014",
+      "slug": "madhava-pi-series",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Madhava-Leibniz series",
+      "hooks": {
+        "en": "Madhava's infinite series for pi, 200 years before Leibniz",
+        "hi-latn": "Madhava ki pi series Leibniz se 200 saal pehle",
+        "hi": "माधव की पाई श्रेणी लाइबनिज़ से 200 साल पहले"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "015",
+      "slug": "fibonacci-indian",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Pingala meru-prastara combinatorics",
+      "hooks": {
+        "en": "Fibonacci sequence in Pingala's Chandas Shastra",
+        "hi-latn": "Fibonacci sequence Pingala me pehle se thi?",
+        "hi": "फिबोनाची अनुक्रम पिंगल में पहले से था?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "016",
+      "slug": "katapayadi",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Katapayadi encoding",
+      "hooks": {
+        "en": "Katapayadi: encoding numbers in letters",
+        "hi-latn": "Katapayadi se numbers ko shlok me kaise chhupate the?",
+        "hi": "कटपयादि से संख्याओं को श्लोक में कैसे छिपाते थे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "017",
+      "slug": "bhaskara-calculus",
+      "pillar": "mathematics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Differentials in Bhaskara, not full calculus",
+      "hooks": {
+        "en": "Bhaskara and early ideas of calculus",
+        "hi-latn": "Kya Bhaskara ne calculus ki taraf ishara kiya?",
+        "hi": "क्या भास्कर ने कलन की ओर इशारा किया?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "018",
+      "slug": "vedic-math-myth",
+      "pillar": "mathematics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Bharati Krishna Tirtha 1965 book, modern origin",
+      "hooks": {
+        "en": "Vedic Maths: ancient or 20th century?",
+        "hi-latn": "Vedic Maths sach me Vedic hai?",
+        "hi": "वैदिक गणित सच में वैदिक है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "019",
+      "slug": "magic-squares",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Magic squares construction",
+      "hooks": {
+        "en": "Magic squares in Indian temples",
+        "hi-latn": "Mandir me magic squares ka math kya hai?",
+        "hi": "मंदिर में जादुई वर्गों का गणित क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "020",
+      "slug": "decimal-fractions",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Decimal fractions history",
+      "hooks": {
+        "en": "Decimal fractions in Indian mathematics",
+        "hi-latn": "Dashamlav bhinn ka itihas",
+        "hi": "दशमलव भिन्न का इतिहास"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "021",
+      "slug": "sushruta-surgery",
+      "pillar": "medicine",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Sushruta Samhita surgical procedures",
+      "hooks": {
+        "en": "Sushruta: rhinoplasty 600 BCE?",
+        "hi-latn": "Sushruta ne 600 BCE me nose surgery ki?",
+        "hi": "सुश्रुत ने 600 ई.पू. में नाक की सर्जरी की?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "022",
+      "slug": "charaka-diagnosis",
+      "pillar": "medicine",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Charaka diagnostic method",
+      "hooks": {
+        "en": "Charaka Samhita: diagnosis by observation",
+        "hi-latn": "Charaka ne diagnosis ka system kaise banaya?",
+        "hi": "चरक ने निदान की प्रणाली कैसे बनाई?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "023",
+      "slug": "smallpox-variolation",
+      "pillar": "medicine",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Evidence for variolation, debated",
+      "hooks": {
+        "en": "Variolation in India before Jenner?",
+        "hi-latn": "Jenner se pehle India me variolation tha?",
+        "hi": "जेनर से पहले भारत में वेरियोलेशन था?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "024",
+      "slug": "ayurveda-trials",
+      "pillar": "medicine",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "RCT evidence is mixed, herb-specific",
+      "hooks": {
+        "en": "What modern RCTs say about Ayurveda",
+        "hi-latn": "Ayurveda par modern trials kya kehte hain?",
+        "hi": "आयुर्वेद पर आधुनिक परीक्षण क्या कहते हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "025",
+      "slug": "yoga-blood-pressure",
+      "pillar": "medicine",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Meta-analyses on yoga and BP",
+      "hooks": {
+        "en": "Yoga and blood pressure: what trials show",
+        "hi-latn": "Yoga se BP kam hota hai? Trials kya kehte hain",
+        "hi": "योग से रक्तचाप कम होता है? परीक्षण क्या कहते हैं"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "026",
+      "slug": "turmeric-curcumin",
+      "pillar": "medicine",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Curcumin bioavailability",
+      "hooks": {
+        "en": "Turmeric: curcumin bioavailability problem",
+        "hi-latn": "Haldi ka curcumin absorb kyun nahi hota?",
+        "hi": "हल्दी का कर्क्यूमिन अवशोषित क्यों नहीं होता?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "027",
+      "slug": "neem-antimicrobial",
+      "pillar": "medicine",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "In vitro vs clinical evidence",
+      "hooks": {
+        "en": "Neem: lab antimicrobial vs clinical use",
+        "hi-latn": "Neem lab me kaam karta hai, clinic me?",
+        "hi": "नीम प्रयोगशाला में काम करता है, क्लिनिक में?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "028",
+      "slug": "pulse-diagnosis",
+      "pillar": "medicine",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "No validated diagnostic accuracy",
+      "hooks": {
+        "en": "Nadi Pariksha: can pulse diagnose disease?",
+        "hi-latn": "Nadi se bimari pakdi ja sakti hai?",
+        "hi": "नाड़ी से बीमारी पकड़ी जा सकती है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "029",
+      "slug": "plastic-surgery-myth",
+      "pillar": "medicine",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Mythic story, not surgical evidence",
+      "hooks": {
+        "en": "Ganesha head transplant = plastic surgery?",
+        "hi-latn": "Ganesha ki kahani plastic surgery ka proof hai?",
+        "hi": "गणेश की कथा प्लास्टिक सर्जरी का प्रमाण है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "030",
+      "slug": "herbal-antibiotics",
+      "pillar": "medicine",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Antimicrobial resistance research",
+      "hooks": {
+        "en": "Herbs vs antibiotics: resistance angle",
+        "hi-latn": "Jadi-booti antibiotics ki jagah le sakti hain?",
+        "hi": "जड़ी-बूटी एंटीबायोटिक की जगह ले सकती हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "031",
+      "slug": "wootz-steel",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Wootz crucible steel, carbon nanotubes debate",
+      "hooks": {
+        "en": "Wootz steel: why Damascus blades were legendary",
+        "hi-latn": "Wootz steel se Damascus talwar kyun famous thi?",
+        "hi": "वूट्ज़ स्टील से दमिश्क तलवार क्यों प्रसिद्ध थी?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "032",
+      "slug": "delhi-iron-pillar",
+      "pillar": "materials",
+      "epistemic_tag": "[MATH]",
+      "claim": "Phosphorus content and passive film",
+      "hooks": {
+        "en": "Delhi Iron Pillar: 1600 years, no rust",
+        "hi-latn": "Delhi Iron Pillar 1600 saal se rust-free kyun?",
+        "hi": "दिल्ली लौह स्तंभ 1600 साल से जंग-मुक्त क्यों?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "033",
+      "slug": "zinc-distillation",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Zawar zinc distillation, earliest",
+      "hooks": {
+        "en": "Zinc distillation in Zawar, 12th century",
+        "hi-latn": "Zawar me 12th century me zinc kaise nikala?",
+        "hi": "ज़ावर में 12वीं सदी में जस्ता कैसे निकाला?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "034",
+      "slug": "rust-proof-myth",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Corrosion science correction",
+      "hooks": {
+        "en": "Iron pillar is NOT rust-proof: what corrosion shows",
+        "hi-latn": "Iron Pillar bilkul rust-free nahi hai — proof",
+        "hi": "लौह स्तंभ बिल्कुल जंग-मुक्त नहीं है — प्रमाण"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "035",
+      "slug": "glass-beads",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Glass bead archaeology",
+      "hooks": {
+        "en": "Ancient Indian glass and bead trade",
+        "hi-latn": "Prachin Bharat ka kaanch aur moti vyapar",
+        "hi": "प्राचीन भारत का काँच और मोती व्यापार"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "036",
+      "slug": "dye-chemistry",
+      "pillar": "materials",
+      "epistemic_tag": " [LAB-ONLY]",
+      "claim": "Indigo dye chemistry",
+      "hooks": {
+        "en": "Indigo and madder: chemistry of Indian dyes",
+        "hi-latn": "Neel aur Manjishtha ka chemistry kya hai?",
+        "hi": "नील और मंजिष्ठा का रसायन क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "037",
+      "slug": "cement-lime",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Lime mortar carbonation",
+      "hooks": {
+        "en": "Lime mortar in Indian forts",
+        "hi-latn": "Kilon me chune ka mortar itna majboot kyun?",
+        "hi": "किलों में चूने का मोर्टार इतना मज़बूत क्यों?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "038",
+      "slug": "gold-purity",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Touchstone assay",
+      "hooks": {
+        "en": "Gold purity testing in ancient India",
+        "hi-latn": "Prachin Bharat me sone ki shuddhta kaise jaanchte the?",
+        "hi": "प्राचीन भारत में सोने की शुद्धता कैसे जाँचते थे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "039",
+      "slug": "bronze-casting",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Lost-wax process",
+      "hooks": {
+        "en": "Chola bronzes: lost-wax casting precision",
+        "hi-latn": "Chola kansya murtivon ki casting kaise hoti thi?",
+        "hi": "चोल कांस्य मूर्तियों की ढलाई कैसे होती थी?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "040",
+      "slug": "cotton-muslin",
+      "pillar": "materials",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Muslin thread count and cotton genetics",
+      "hooks": {
+        "en": "Muslin: why Dhaka muslin was 'woven air'",
+        "hi-latn": "Dhaka muslin ko 'woven air' kyun kehte the?",
+        "hi": "ढाका मलमल को 'बुनी हुई हवा' क्यों कहते थे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "041",
+      "slug": "mercury-ion-engine",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "NASA used mercury propellant in early ion thrusters; Vimana mercury vortex is unproven",
+      "hooks": {
+        "en": "Mercury ion engine: myth vs NASA's real mercury thruster",
+        "hi-latn": "Mercury engine myth hai ya NASA ka real thruster?",
+        "hi": "पारा इंजन मिथक है या नासा का असली थ्रस्टर?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "042",
+      "slug": "pushpak-to-falcon9",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Mythic vimana vs Tsiolkovsky rocket equation",
+      "hooks": {
+        "en": "Pushpak Vimana to Falcon 9: what physics actually allows",
+        "hi-latn": "Pushpak se Falcon 9 tak — physics kya allow karta hai?",
+        "hi": "पुष्पक से फाल्कन 9 तक — भौतिकी क्या अनुमति देती है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "043",
+      "slug": "vimana-shastra",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Vaimanika Shastra dated to early 20th c., channelled text",
+      "hooks": {
+        "en": "Vaimanika Shastra: 1904 text, not ancient?",
+        "hi-latn": "Vaimanika Shastra sach me prachin hai?",
+        "hi": "वैमानिक शास्त्र सच में प्राचीन है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "044",
+      "slug": "kite-aerodynamics",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Lift/drag on kites",
+      "hooks": {
+        "en": "Kites: India's earliest aerodynamics lab",
+        "hi-latn": "Patang se aerodynamics kaise samjhein?",
+        "hi": "पतंग से वायुगतिकी कैसे समझें?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "045",
+      "slug": "rocket-mysore",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Mysorean rockets influenced Congreve rockets",
+      "hooks": {
+        "en": "Mysorean rockets: Tipu Sultan's iron rockets",
+        "hi-latn": "Tipu Sultan ke lohe ke rocket ne British ko haraaya?",
+        "hi": "टीपू सुल्तान के लोहे के रॉकेट ने ब्रिटिश को हराया?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "046",
+      "slug": "glider-shivkar",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "No contemporary evidence, claim from 1950s",
+      "hooks": {
+        "en": "Shivkar Bapuji Talpade: did he fly in 1895?",
+        "hi-latn": "Talpade ne 1895 me udaan bhari thi? Proof kya hai?",
+        "hi": "तलपड़े ने 1895 में उड़ान भरी थी? प्रमाण क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "047",
+      "slug": "bird-flight",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Analogical descriptions, not aerodynamics",
+      "hooks": {
+        "en": "Bird flight in Vedic texts vs aerodynamics",
+        "hi-latn": "Vedon me pakshi udaan ka varnan vs physics",
+        "hi": "वेदों में पक्षी उड़ान का वर्णन बनाम भौतिकी"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "048",
+      "slug": "parachute-idea",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Parachute history, Leonardo vs earlier",
+      "hooks": {
+        "en": "Early parachute ideas in India?",
+        "hi-latn": "Bharat me parachute ka vichar kab aaya?",
+        "hi": "भारत में पैराशूट का विचार कब आया?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "049",
+      "slug": "balloon-montgolfier",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Buoyancy calculation",
+      "hooks": {
+        "en": "Hot air balloons: physics in 60 seconds",
+        "hi-latn": "Garam hawa ka gubbara kaise udta hai?",
+        "hi": "गरम हवा का गुब्बारा कैसे उड़ता है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "050",
+      "slug": "reusable-rockets",
+      "pillar": "aeronautics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Delta-v and propellant fraction",
+      "hooks": {
+        "en": "Why Falcon 9 landing is hard: rocket equation",
+        "hi-latn": "Falcon 9 landing itni mushkil kyun hai?",
+        "hi": "फाल्कन 9 लैंडिंग इतनी मुश्किल क्यों है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "051",
+      "slug": "brihadeeswara-shadow",
+      "pillar": "architecture",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Shadow myth vs geometry",
+      "hooks": {
+        "en": "Brihadeeswara: does the shadow really never fall?",
+        "hi-latn": "Brihadeeswara ka shadow sach me kabhi nahi girta?",
+        "hi": "बृहदीश्वर का साया सच में कभी नहीं गिरता?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "052",
+      "slug": "konark-sundial",
+      "pillar": "architecture",
+      "epistemic_tag": "[MATH]",
+      "claim": "Konark wheel timekeeping test",
+      "hooks": {
+        "en": "Konark wheel as sundial: how accurate?",
+        "hi-latn": "Konark ka pahiya sundial kitna accurate hai?",
+        "hi": "कोणार्क का पहिया सूर्यघड़ी कितना सटीक है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "053",
+      "slug": "stepwells",
+      "pillar": "architecture",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Stepwell hydrology",
+      "hooks": {
+        "en": "Stepwells: engineering water in deserts",
+        "hi-latn": "Baori me paani ka engineering kya tha?",
+        "hi": "बावड़ी में पानी का इंजीनियरिंग क्या था?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "054",
+      "slug": "vasthu-acoustics",
+      "pillar": "architecture",
+      "epistemic_tag": "[MATH]",
+      "claim": "Acoustic resonance",
+      "hooks": {
+        "en": "Temple acoustics: why mantras echo",
+        "hi-latn": "Mandir me mantra goonjta kyun hai?",
+        "hi": "मंदिर में मंत्र गूँजता क्यों है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "055",
+      "slug": "taj-geometry",
+      "pillar": "architecture",
+      "epistemic_tag": "[MATH]",
+      "claim": "Symmetry measurement",
+      "hooks": {
+        "en": "Taj Mahal symmetry: perfect or optical?",
+        "hi-latn": "Taj Mahal ki symmetry perfect hai ya optical illusion?",
+        "hi": "ताज महल की सममिति पूर्ण है या दृष्टिभ्रम?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "056",
+      "slug": "hampi-pillars",
+      "pillar": "architecture",
+      "epistemic_tag": "[MATH]",
+      "claim": "Musical pillars acoustics",
+      "hooks": {
+        "en": "Hampi musical pillars: stone that sings",
+        "hi-latn": "Hampi ke khambhe pathar hokar gaate kaise hain?",
+        "hi": "हम्पी के खंभे पत्थर होकर गाते कैसे हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "057",
+      "slug": "ram-setu",
+      "pillar": "architecture",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Geology of Adam's Bridge, limestone shoals",
+      "hooks": {
+        "en": "Ram Setu: natural formation or man-made?",
+        "hi-latn": "Ram Setu natural hai ya man-made?",
+        "hi": "राम सेतु प्राकृतिक है या मानव-निर्मित?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "058",
+      "slug": "ellora-carving",
+      "pillar": "architecture",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Kailasa excavation volume",
+      "hooks": {
+        "en": "Ellora Kailasa: carved top-down from one rock",
+        "hi-latn": "Ellora Kailasa ek hi pathar se upar se neeche kaise?",
+        "hi": "एलोरा कैलास एक ही पत्थर से ऊपर से नीचे कैसे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "059",
+      "slug": "earthquake-proof",
+      "pillar": "architecture",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Dry masonry and base isolation debate",
+      "hooks": {
+        "en": "Earthquake-proof temples: base isolation before modern?",
+        "hi-latn": "Mandir bhukamp-proof kaise bane?",
+        "hi": "मंदिर भूकंप-रोधी कैसे बने?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "060",
+      "slug": "qutub-minar",
+      "pillar": "architecture",
+      "epistemic_tag": "[MATH]",
+      "claim": "Height and tilt measurement",
+      "hooks": {
+        "en": "Qutub Minar: lean, height, and math",
+        "hi-latn": "Qutub Minar ka jhukav aur unchai ka math",
+        "hi": "क़ुतुब मीनार का झुकाव और ऊँचाई का गणित"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "061",
+      "slug": "panini-grammar",
+      "pillar": "linguistics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Panini formal grammar, Backus-Naur parallel",
+      "hooks": {
+        "en": "Panini's Ashtadhyayi: 4000 rules as code",
+        "hi-latn": "Panini ka vyakaran ek code jaisa kyun hai?",
+        "hi": "पाणिनि का व्याकरण एक कोड जैसा क्यों है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "062",
+      "slug": "sanskrit-ai",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "NASA Sanskrit claim debunked / context",
+      "hooks": {
+        "en": "Sanskrit for AI: is it really best for computers?",
+        "hi-latn": "Sanskrit computer ke liye sabse achhi bhasha hai?",
+        "hi": "संस्कृत कंप्यूटर के लिए सबसे अच्छी भाषा है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "063",
+      "slug": "devanagari-phonetics",
+      "pillar": "linguistics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Phonetic ordering",
+      "hooks": {
+        "en": "Devanagari: phonetic perfection?",
+        "hi-latn": "Devanagari kitni phonetic hai?",
+        "hi": "देवनागरी कितनी ध्वन्यात्मक है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "064",
+      "slug": "tamil-sangam",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Sangam dating",
+      "hooks": {
+        "en": "Tamil Sangam literature: dating debate",
+        "hi-latn": "Sangam sahitya kitna purana hai?",
+        "hi": "संगम साहित्य कितना पुराना है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "065",
+      "slug": "indo-european",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Comparative linguistics",
+      "hooks": {
+        "en": "Sanskrit and Indo-European: what linguistics proves",
+        "hi-latn": "Sanskrit aur Indo-European ka rishta kya hai?",
+        "hi": "संस्कृत और इंडो-यूरोपीय का रिश्ता क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "066",
+      "slug": "shiva-sutras",
+      "pillar": "linguistics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Shiva Sutras as meta-language",
+      "hooks": {
+        "en": "Shiva Sutras: 14 sounds as compression",
+        "hi-latn": "Shiva Sutra 14 dhwani me poora vyakaran?",
+        "hi": "शिव सूत्र 14 ध्वनियों में पूरा व्याकरण?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "067",
+      "slug": "bharata-natyam",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Rasa theory",
+      "hooks": {
+        "en": "Natya Shastra: rasa theory and emotion",
+        "hi-latn": "Natya Shastra me Rasa siddhant kya hai?",
+        "hi": "नाट्य शास्त्र में रस सिद्धांत क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "068",
+      "slug": "manuscripts",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Manuscript census estimates",
+      "hooks": {
+        "en": "How many Sanskrit manuscripts survive?",
+        "hi-latn": "Kitni Sanskrit pandulipi bachi hain?",
+        "hi": "कितनी संस्कृत पांडुलिपियाँ बची हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "069",
+      "slug": "bhasha-evolution",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Language evolution",
+      "hooks": {
+        "en": "Hindi, Urdu, Sanskrit: one family tree",
+        "hi-latn": "Hindi-Urdu-Sanskrit ka family tree",
+        "hi": "हिंदी-उर्दू-संस्कृत का वंश वृक्ष"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "070",
+      "slug": "sandhi-rules",
+      "pillar": "linguistics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Sandhi as phonological rules",
+      "hooks": {
+        "en": "Sandhi: why Sanskrit sounds change at word boundaries",
+        "hi-latn": "Sandhi me shabd kyun badal jaate hain?",
+        "hi": "संधि में शब्द क्यों बदल जाते हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "071",
+      "slug": "yoga-neuroscience",
+      "pillar": "mind",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "fMRI yoga studies, small samples",
+      "hooks": {
+        "en": "Yoga and brain: what fMRI shows",
+        "hi-latn": "Yoga se dimaag me kya badalta hai? fMRI kya kehta hai",
+        "hi": "योग से दिमाग में क्या बदलता है? fMRI क्या कहता है"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "072",
+      "slug": "meditation-cortisol",
+      "pillar": "mind",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Meditation cortisol meta-analysis",
+      "hooks": {
+        "en": "Meditation and cortisol: stress evidence",
+        "hi-latn": "Dhyan se cortisol kam hota hai?",
+        "hi": "ध्यान से कोर्टिसोल कम होता है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "073",
+      "slug": "pranayama-lungs",
+      "pillar": "mind",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Spirometry studies",
+      "hooks": {
+        "en": "Pranayama: lung capacity measurement",
+        "hi-latn": "Pranayam se lung capacity badhti hai?",
+        "hi": "प्राणायाम से फेफड़ों की क्षमता बढ़ती है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "074",
+      "slug": "kundalini-myth",
+      "pillar": "mind",
+      "epistemic_tag": "[MYTH]",
+      "claim": "No neuroscientific evidence for kundalini energy",
+      "hooks": {
+        "en": "Kundalini awakening: neuroscience or myth?",
+        "hi-latn": "Kundalini jagran neuroscience hai ya myth?",
+        "hi": "कुंडलिनी जागरण तंत्रिका विज्ञान है या मिथक?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "075",
+      "slug": "chakra-anatomy",
+      "pillar": "mind",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Chakra-plexus mapping is modern reinterpretation",
+      "hooks": {
+        "en": "Chakras vs nerve plexuses: mapping test",
+        "hi-latn": "Chakra aur nerve plexus ek hi hain?",
+        "hi": "चक्र और तंत्रिका जाल एक ही हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "076",
+      "slug": "memory-techniques",
+      "pillar": "mind",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Oral transmission techniques",
+      "hooks": {
+        "en": "Vedic memory: how pandits memorized 10,000 verses",
+        "hi-latn": "Pandit 10,000 shlok kaise yaad rakhte the?",
+        "hi": "पंडित 10,000 श्लोक कैसे याद रखते थे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "077",
+      "slug": "sleep-yoga-nidra",
+      "pillar": "mind",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Yoga Nidra EEG studies",
+      "hooks": {
+        "en": "Yoga Nidra and sleep: EEG evidence",
+        "hi-latn": "Yoga Nidra neend jaisa hai? EEG kya kehta hai",
+        "hi": "योग निद्रा नींद जैसा है? EEG क्या कहता है"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "078",
+      "slug": "ayurveda-doshas",
+      "pillar": "mind",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Dosha questionnaires lack validation",
+      "hooks": {
+        "en": "Doshas: can we test Vata-Pitta-Kapha?",
+        "hi-latn": "Dosha ko test kiya ja sakta hai?",
+        "hi": "दोष को परीक्षण किया जा सकता है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "079",
+      "slug": "mantra-frequency",
+      "pillar": "mind",
+      "epistemic_tag": "[MYTH]",
+      "claim": "432 Hz claim has no evidence",
+      "hooks": {
+        "en": "Om 432 Hz: real frequency or internet myth?",
+        "hi-latn": "Om 432 Hz sach hai ya internet myth?",
+        "hi": "ॐ 432 Hz सच है या इंटरनेट मिथक?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "080",
+      "slug": "third-eye-pineal",
+      "pillar": "mind",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Pineal gland function vs third eye claim",
+      "hooks": {
+        "en": "Third eye = pineal gland? Anatomy check",
+        "hi-latn": "Third eye pineal gland hai?",
+        "hi": "तीसरी आँख पीनियल ग्रंथि है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "081",
+      "slug": "rasa-shastra",
+      "pillar": "chemistry",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Mercury toxicity, bhasma studies",
+      "hooks": {
+        "en": "Rasa Shastra: mercury in Ayurveda, toxic or medicine?",
+        "hi-latn": "Rasa Shastra me para dawa hai ya zeher?",
+        "hi": "रस शास्त्र में पारा दवा है या ज़हर?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "082",
+      "slug": "gunpowder-india",
+      "pillar": "chemistry",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Gunpowder transmission debate",
+      "hooks": {
+        "en": "Gunpowder in India: when did it arrive?",
+        "hi-latn": "Bharat me barood kab aaya?",
+        "hi": "भारत में बारूद कब आया?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "083",
+      "slug": "soap-ancient",
+      "pillar": "chemistry",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Saponins surfactant chemistry",
+      "hooks": {
+        "en": "Ancient Indian soap: reetha and shikakai chemistry",
+        "hi-latn": "Reetha-Shikakai ka chemistry kya hai?",
+        "hi": "रीठा-शिकाकाई का रसायन क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "084",
+      "slug": "fermentation",
+      "pillar": "chemistry",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Lactic acid fermentation",
+      "hooks": {
+        "en": "Fermentation: idli, dosa, and microbiology",
+        "hi-latn": "Idli-dosa ka fermentation microbiology",
+        "hi": "इडली-डोसा का किण्वन सूक्ष्मजीव विज्ञान"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "085",
+      "slug": "alcohol-distillation",
+      "pillar": "chemistry",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Distillation archaeology",
+      "hooks": {
+        "en": "Distillation in India: evidence",
+        "hi-latn": "Bharat me aasavan kab shuru hua?",
+        "hi": "भारत में आसवन कब शुरू हुआ?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "086",
+      "slug": "ink-manuscripts",
+      "pillar": "chemistry",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Iron gall ink chemistry",
+      "hooks": {
+        "en": "Manuscript ink: how it lasted 1000 years",
+        "hi-latn": "Pandulipi ki syahi 1000 saal kaise tikti hai?",
+        "hi": "पांडुलिपि की स्याही 1000 साल कैसे टिकती है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "087",
+      "slug": "perfume-ittar",
+      "pillar": "chemistry",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Kannauj ittar tradition",
+      "hooks": {
+        "en": "Ittar: distillation of flowers",
+        "hi-latn": "Ittar kaise banta hai? Distillation ka khel",
+        "hi": "इत्र कैसे बनता है? आसवन का खेल"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "088",
+      "slug": "salt-petre",
+      "pillar": "chemistry",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Saltpetre trade",
+      "hooks": {
+        "en": "Saltpetre: India's gunpowder export",
+        "hi-latn": "Shora Bharat ka gunpowder export kaise bana?",
+        "hi": "शोरा भारत का बारूद निर्यात कैसे बना?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "089",
+      "slug": "ayurveda-metals",
+      "pillar": "chemistry",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Bhasma nanoparticle studies, safety debate",
+      "hooks": {
+        "en": "Bhasma: nano-particles or heavy metals?",
+        "hi-latn": "Bhasma nano hai ya heavy metal?",
+        "hi": "भस्म नैनो है या भारी धातु?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "090",
+      "slug": "dye-indigo-synth",
+      "pillar": "chemistry",
+      "epistemic_tag": "[LAB-ONLY]",
+      "claim": "Indigo molecule identical",
+      "hooks": {
+        "en": "Indigo synthesis vs natural indigo",
+        "hi-latn": "Natural neel vs synthetic neel ka chemistry",
+        "hi": "प्राकृतिक नील बनाम कृत्रिम नील का रसायन"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "091",
+      "slug": "monsoon-navigation",
+      "pillar": "navigation",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Monsoon navigation, Hippalus debate",
+      "hooks": {
+        "en": "Monsoon winds: how Indian sailors used them",
+        "hi-latn": "Mausam ki hawa se navik kaise chalte the?",
+        "hi": "मानसून की हवा से नाविक कैसे चलते थे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "092",
+      "slug": "compass-india",
+      "pillar": "navigation",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Matsya Yantra evidence is weak",
+      "hooks": {
+        "en": "Did India have a compass? Matsya Yantra",
+        "hi-latn": "Bharat me compass tha? Matsya Yantra kya hai?",
+        "hi": "भारत में कम्पास था? मत्स्य यंत्र क्या है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "093",
+      "slug": "lothal-dockyard",
+      "pillar": "navigation",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Lothal dockyard archaeology, debated",
+      "hooks": {
+        "en": "Lothal: world's earliest dockyard?",
+        "hi-latn": "Lothal duniya ka sabse purana dockyard hai?",
+        "hi": "लोथल दुनिया का सबसे पुराना डॉकयार्ड है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "094",
+      "slug": "sailing-dhow",
+      "pillar": "navigation",
+      "epistemic_tag": "[MATH]",
+      "claim": "Lateen sail aerodynamics",
+      "hooks": {
+        "en": "Dhow sailing: lateen sail physics",
+        "hi-latn": "Dhow ki lateen sail ka physics",
+        "hi": "धो की लैटिन पाल का भौतिकी"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "095",
+      "slug": "time-ghatika",
+      "pillar": "navigation",
+      "epistemic_tag": "[MATH]",
+      "claim": "Ghatika calculation",
+      "hooks": {
+        "en": "Ghatika: Indian time unit 24 minutes",
+        "hi-latn": "Ghatika 24 minute kaise hota hai?",
+        "hi": "घटिका 24 मिनट कैसे होता है?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "096",
+      "slug": "maps-puranic",
+      "pillar": "navigation",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Puranic geography is cosmological",
+      "hooks": {
+        "en": "Puranic geography: Jambudvipa as map?",
+        "hi-latn": "Jambudvipa ek map hai ya cosmology?",
+        "hi": "जंबूद्वीप एक मानचित्र है या ब्रह्मांड विज्ञान?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "097",
+      "slug": "trade-roman",
+      "pillar": "navigation",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Indo-Roman trade, Muziris",
+      "hooks": {
+        "en": "Roman trade with India: pepper and gold",
+        "hi-latn": "Roman Bharat se kali mirch kyun khareedte the?",
+        "hi": "रोमन भारत से काली मिर्च क्यों खरीदते थे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "098",
+      "slug": "astronavigation",
+      "pillar": "navigation",
+      "epistemic_tag": "[MATH]",
+      "claim": "Celestial navigation",
+      "hooks": {
+        "en": "Star navigation without GPS",
+        "hi-latn": "Bina GPS ke taaron se rasta kaise?",
+        "hi": "बिना GPS के तारों से रास्ता कैसे?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "099",
+      "slug": "calendar-reforms",
+      "pillar": "navigation",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Lunar vs solar calendars",
+      "hooks": {
+        "en": "Indian calendars: why so many?",
+        "hi-latn": "Bharat me itne calendar kyun hain?",
+        "hi": "भारत में इतने कैलेंडर क्यों हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "100",
+      "slug": "sundial-jantar",
+      "pillar": "navigation",
+      "epistemic_tag": "[MATH]",
+      "claim": "Jantar Mantar accuracy",
+      "hooks": {
+        "en": "Jantar Mantar: giant instruments that still work",
+        "hi-latn": "Jantar Mantar ke vishal yantra aaj bhi kaam karte hain?",
+        "hi": "जंतर मंतर के विशाल यंत्र आज भी काम करते हैं?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft"
+    },
+    {
+      "id": "101",
+      "slug": "expanding-universe-tiktok",
+      "pillar": "astronomy",
+      "epistemic_tag": "[MYTH]",
+      "claim": "Universe as TikTok Liquify-pen click is a humorous analogy, not a theory. Real part: expansion is accelerating, redshift measures recession.",
+      "hooks": {
+        "en": "The universe is expanding — but into what?",
+        "hi-latn": "Brahmand phail raha hai — par kis me?",
+        "hi": "ब्रह्मांड फैल रहा है — पर किसमें?"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft-from-reel"
+    },
+    {
+      "id": "102",
+      "slug": "vp-vnp-alien-math",
+      "pillar": "mathematics",
+      "epistemic_tag": "[MATH]",
+      "claim": "Claude published a 72,932-line Lean formalization claiming VP != VNP over every field. Machine-checked steps, human-unchecked statement. Does NOT settle P vs NP.",
+      "hooks": {
+        "en": "We have officially entered the era of Alien Mathematics — 72,932 lines, no human wrote it.",
+        "hi-latn": "Alien Mathematics ka era shuru ho gaya — 72,932 lines, kisi insaan ne nahi likha.",
+        "hi": "एलियन गणित का युग शुरू हो गया — 72,932 पंक्तियाँ, किसी इंसान ने नहीं लिखीं।"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft-from-reel"
+    },
+    {
+      "id": "103",
+      "slug": "visvarupa-mcp",
+      "pillar": "linguistics",
+      "epistemic_tag": "[HISTORY]",
+      "claim": "Visvarupa is an open-source MCP graph of 138,214 verses + 171,627 cited links across 9 texts. Every link must cite its Sanskrit verse. Can be the source layer for sanatan-science-revival.",
+      "hooks": {
+        "en": "One MCP just blew my mind — 138,214 verses, one graph, every link cites its Sanskrit verse.",
+        "hi-latn": "Ek MCP ne dimaag hila diya — 138,214 shlok, ek graph, har link ke peeche Sanskrit shlok.",
+        "hi": "एक MCP ने दिमाग हिला दिया — 138,214 श्लोक, एक ग्राफ़, हर लिंक के पीछे संस्कृत श्लोक।"
+      },
+      "verification": "AI-DRAFT",
+      "status": "draft-from-reel"
+    }
+  ]
+}

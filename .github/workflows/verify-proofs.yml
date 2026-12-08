@@ -1,0 +1,37 @@
+name: Verify Proofs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Block video/audio binaries
+        run: |
+          BAD=$(find . -type f \( -name "*.mp4" -o -name "*.mov" -o -name "*.mkv" -o -name "*.webm" -o -name "*.wav" -o -name "*.mp3" \))
+          if [ -n "$BAD" ]; then
+            echo "Media binaries are not allowed in this repository:"
+            echo "$BAD"
+            exit 1
+          fi
+
+      - name: Check catalog.json is fresh and reel folders match catalog
+        run: |
+          pip install pyyaml
+          python3 pipeline/build_site_index.py --check
+
+      - name: Run all verify_*.py proofs
+        run: |
+          for f in reels/*/verify_*.py; do
+            echo "=== Running $f ==="
+            python3 "$f"
+          done

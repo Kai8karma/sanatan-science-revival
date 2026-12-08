@@ -1,0 +1,16 @@
+id: "102"
+slug: "vp-vnp-alien-math"
+pillar: "mathematics"
+epistemic_tag: "[MATH]"
+claim_summary: "Claude published a 72,932-line Lean formalization claiming VP != VNP over every field. Machine-checked steps, human-unchecked statement. Does NOT settle P vs NP."
+verification: "AI-DRAFT"
+status: "draft-from-reel"
+duration_sec: 45
+languages: ["en", "hi-latn", "hi"]
+primary_source: "Anthropic formal-math repo, vp-vnp/README — VP != VNP over every field, Claude (Anthropic), 23 Nov 2026, 70-page paper + 324 Lean files"
+inspired_by: "Instagram Reel by @aden_gomes — DgHGMRAJpwE — Day 5 Alien Mathematics, Case #074"
+proof_file: "verify_vp_vnp.py"
+hooks:
+  en: "We have officially entered the era of Alien Mathematics — 72,932 lines, no human wrote it."
+  hi-latn: "Alien Mathematics ka era shuru ho gaya — 72,932 lines, kisi insaan ne nahi likha."
+  hi: "एलियन गणित का युग शुरू हो गया — 72,932 पंक्तियाँ, किसी इंसान ने नहीं लिखीं।"

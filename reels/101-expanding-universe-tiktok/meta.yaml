@@ -1,0 +1,16 @@
+id: "101"
+slug: "expanding-universe-tiktok"
+pillar: "astronomy"
+epistemic_tag: "[MYTH]"
+claim_summary: "Universe as TikTok Liquify-pen click is a humorous analogy, not a theory. Real part: expansion is accelerating, redshift measures recession."
+verification: "AI-DRAFT"
+status: "draft-from-reel"
+duration_sec: 45
+languages: ["en", "hi-latn", "hi"]
+primary_source: "Riess et al. 1998 / Perlmutter et al. 1999 — accelerating expansion from Type Ia supernovae; Hubble 1929"
+inspired_by: "Instagram Reel by @aldarwinogradow — DgpYoJrswWv — speculative humor reel"
+proof_file: "verify_expanding_universe.py"
+hooks:
+  en: "The universe is expanding — but into what?"
+  hi-latn: "Brahmand phail raha hai — par kis me?"
+  hi: "ब्रह्मांड फैल रहा है — पर किसमें?"

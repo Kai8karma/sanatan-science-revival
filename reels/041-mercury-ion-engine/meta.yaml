@@ -1,0 +1,11 @@
+id: "041"
+slug: "mercury-ion-engine"
+pillar: "aeronautics"
+epistemic_tag: "[LAB-ONLY]"
+claim_summary: "NASA used mercury propellant in early ion thrusters; Vimana mercury vortex is unproven"
+verification: "AI-DRAFT"
+status: "exemplar"
+duration_sec: 45
+languages: ["en", "hi-latn", "hi"]
+primary_source: "NASA SERT II (1970) — mercury ion thruster flight test; Sovey et al. NASA TM"
+proof_file: "verify_mercury_ion_engine.py"

@@ -1,0 +1,16 @@
+id: "103"
+slug: "visvarupa-mcp"
+pillar: "linguistics"
+epistemic_tag: "[HISTORY]"
+claim_summary: "Visvarupa is an open-source MCP graph of 138,214 verses + 171,627 cited links across 9 texts. Every link must cite its Sanskrit verse. Can be the source layer for sanatan-science-revival."
+verification: "AI-DRAFT"
+status: "draft-from-reel"
+duration_sec: 45
+languages: ["en", "hi-latn", "hi"]
+primary_source: "Visvarupa repo HimanshuMohanty-Git24/visvarupa, snapshot 28 Nov 2026 commit 65ecc74, MIT code / CC BY 4.0 data, https://visvarupa.vercel.app"
+inspired_by: "Instagram Reel by @5aitec — DghjlMqyhyO — 4 Dec 2026"
+proof_file: "verify_visvarupa_mcp.py"
+hooks:
+  en: "One MCP just blew my mind — 138,214 verses, one graph, every link cites its Sanskrit verse."
+  hi-latn: "Ek MCP ne dimaag hila diya — 138,214 shlok, ek graph, har link ke peeche Sanskrit shlok."
+  hi: "एक MCP ने दिमाग हिला दिया — 138,214 श्लोक, एक ग्राफ़, हर लिंक के पीछे संस्कृत श्लोक।"

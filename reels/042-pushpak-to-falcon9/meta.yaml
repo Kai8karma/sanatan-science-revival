@@ -1,0 +1,11 @@
+id: "042"
+slug: "pushpak-to-falcon9"
+pillar: "aeronautics"
+epistemic_tag: "[MYTH]"
+claim_summary: "Mythic vimana vs Tsiolkovsky rocket equation"
+verification: "AI-DRAFT"
+status: "exemplar"
+duration_sec: 45
+languages: ["en", "hi-latn", "hi"]
+primary_source: "Valmiki Ramayana, Sundara Kanda — Pushpaka Vimana description (literary, not engineering blueprint)"
+proof_file: "verify_pushpak_to_falcon9.py"
