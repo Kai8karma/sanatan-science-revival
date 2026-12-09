@@ -48,8 +48,8 @@ Script is already in `reels/001-aryabhata-year/scripts/`
 - Set up GitHub Sponsors draft (₹2,000 / scholar review bounty)
 
 ## DONE = CHECKLIST
-- [ ] Repo pushed, Pages live
-- [ ] Visvarupa MCP connected, test verse returned
+- [x] Repo pushed, Pages live
+- [x] Visvarupa MCP connected, test verse returned (`get_verse bg:11.13`)
 - [ ] Reel 001 recorded + posted
 - [ ] README updated with LIVE link
 - [ ] 3 scholar DMs sent

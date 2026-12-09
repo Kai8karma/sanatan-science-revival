@@ -8,4 +8,5 @@ status: "exemplar"
 duration_sec: 45
 languages: ["en", "hi-latn", "hi"]
 primary_source: "Valmiki Ramayana, Sundara Kanda — Pushpaka Vimana description (literary, not engineering blueprint)"
+visvarupa_id: "ram:object/pushpaka"
 proof_file: "verify_pushpak_to_falcon9.py"

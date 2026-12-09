@@ -28,12 +28,18 @@ cat reels/001-aryabhata-year/meta.yaml
 - `brand/instagram/` — profile photo, highlight covers, profile copy
 - `CLAUDE.md` — project context for AI assistants
 
+## Live
+- Explorer: https://kai8karma.github.io/sanatan-science-revival/
+- Repo: https://github.com/Kai8karma/sanatan-science-revival
+
 ## Media CV Ledger
-| Metric | Target |
-| GitHub Stars | 1k |
-| Scholar-verified PRs merged | 25 |
-| YouTube Partner Program | Monetized via proof-linked Shorts |
-| GitHub Sponsors | Funds scholar review bounties |
+| Metric | Current | Target |
+|---|---|---|
+| Reel 001 (Aryabhata Year) | Recording (Day 0) | Live on IG / YT Shorts / X |
+| GitHub Stars | 0 | 1k |
+| Scholar-verified PRs merged | 0 | 25 |
+| YouTube Partner Program | Not started | Monetized via proof-linked Shorts |
+| GitHub Sponsors | Not set up | Funds scholar review bounties |
 
 ## License
 Code/data: MIT / CC BY-SA 4.0. Videos: © All Rights Reserved. See LICENSE.
